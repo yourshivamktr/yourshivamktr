@@ -64,6 +64,9 @@ Coming soon! I'm currently learning and building projects.
 Stay tuned for my upcoming work in AI/ML and Web Development.
 
 ---
+## 🐍 Contribution Graph
+
+![Snake animation](https://raw.githubusercontent.com/yourshivamktr/yourshivamktr/output/github-contribution-grid-snake.svg)
 
 ## 💡 Developer Mindset
 
